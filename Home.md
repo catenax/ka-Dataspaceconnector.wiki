@@ -12,8 +12,6 @@ git cherry-pick "any-patch-commit"
 
 Adapt repository urls and version numbers to the new patch number
 
-mvn versions:set -DnewVersion="patch_version"
-
 Finally, perform the deployment
 
 ./gradlew --continue clean build publish -x test
